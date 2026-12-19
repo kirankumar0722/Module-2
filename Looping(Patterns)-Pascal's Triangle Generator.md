@@ -39,4 +39,4 @@ Add Code Here
 
 ## Result
 
-Successfully wrote To write a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
+Successfully wrote a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
