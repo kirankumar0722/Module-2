@@ -19,4 +19,4 @@ Add code here
 <img width="327" height="192" alt="Screenshot 2026-12-19 222619" src="https://github.com/user-attachments/assets/6e50b7de-0a99-4e35-9f5b-2a1b1b6c8ac6" />
 
 ## Result
-Successfully wrote To write a Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum.
+Successfully wrote a Python program that defines a **lambda function** which takes two arguments `a` and `b`, and returns their sum.
