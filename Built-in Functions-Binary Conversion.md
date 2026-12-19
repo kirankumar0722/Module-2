@@ -18,4 +18,4 @@ Add Code Here
 <img width="538" height="60" alt="image" src="https://github.com/user-attachments/assets/b958fb62-3eae-44e2-9d7c-851b0fd99c43" />
 
 ## Result
-Successfully wrote To write a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
+Successfully wrote a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
