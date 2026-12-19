@@ -26,4 +26,4 @@ Add code Here
 <img width="363" height="202" alt="Screenshot 2026-12-19 223226" src="https://github.com/user-attachments/assets/4a0194d2-f415-4469-890c-7b314f0c5d4c" />
 
 ## Result
-Successfully wrote To write a Python program that checks whether a given number is a **palindrome** using loops.
+Successfully wrote a Python program that checks whether a given number is a **palindrome** using loops.
