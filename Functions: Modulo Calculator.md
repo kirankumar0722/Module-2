@@ -13,6 +13,7 @@ To write a Python program that defines a function which accepts two values and r
 ## 🧾 Program
 
 Add code Here
+
 <img width="425" height="241" alt="Screenshot 2026-12-19 222330" src="https://github.com/user-attachments/assets/9c043271-8817-47ee-992f-69271cd2b6fb" />
 
 ## Output
